@@ -35,7 +35,7 @@ Para clonar y ejecutar este servicio de forma local, necesitas tener instalado J
 
 ```bash
 # 1. Clonar este repositorio
- git clone https://github.com/csalazarnirrian
+ git clone https://github.com/csalazarnirrian/Canciones
 # 2. Ingresar al directorio del proyecto
  cd Canciones
 # 3. Compilar y empaquetar el proyecto
