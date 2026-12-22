@@ -33,7 +33,7 @@ El código fuente implementa una separación de responsabilidades limpia, estruc
 ## Requisitos y Ejecución Local
 Para clonar y ejecutar este servicio de forma local, necesitas tener instalado Java JDK 17, Apache Maven y un servidor MYSQL activo.
 
-```bash ...
+```bash
 # 1. Clonar este repositorio
  git clone https://github.com/csalazarnirrian/Canciones
 # 2. Ingresar al directorio del proyecto
