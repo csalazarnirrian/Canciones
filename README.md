@@ -43,7 +43,7 @@ Para clonar y ejecutar este servicio de forma local, necesitas tener instalado J
 # 4. Iniciar la aplicación
  mvn spring-boot:run
 ```
-Navega e interactúa con el catálogo musical a través de la dirección local: `https://localhost:8080`
+Navega e interactúa con el catálogo musical a través de la dirección local: `http://localhost:8080`
 ---
 
 ## Información de Contacto
